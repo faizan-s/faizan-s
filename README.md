@@ -20,7 +20,7 @@ Most of my work lives in private enterprise codebases, so this profile shows onl
 
 ## Featured project
 
-- [resume-autofiller](https://github.com/faizan-s/resume-autofiller): a Chrome and Edge extension that fills job application forms from your resume, with a review step before anything is entered.
+- [resume-autofiller](https://github.com/faizan-s/resume-autofiller): a Chrome and Edge extension (Manifest V3, JavaScript) that fills job application forms from your resume. Nothing is entered until you approve it, everything stays local, and a jsdom test suite checks that the extension makes no network calls.
 
 ## Connect
 
